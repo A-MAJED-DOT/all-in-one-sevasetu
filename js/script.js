@@ -1219,6 +1219,7 @@ function renderServices() {
    9. ACTIVE FILTER CHIPS
 ========================================================= */
 
+
 function renderActiveFilters() {
 
   if (!elements.activeFilters) {
@@ -1226,7 +1227,6 @@ function renderActiveFilters() {
   }
 
   const chips = [];
-
 
   // Search chip
   if (activeSearch) {
@@ -1243,7 +1243,6 @@ function renderActiveFilters() {
     `);
   }
 
-
   // Category chip
   if (activeCategory !== DEFAULT_CATEGORY) {
     chips.push(`
@@ -1258,7 +1257,6 @@ function renderActiveFilters() {
       </button>
     `);
   }
-
 
   // Type chip
   if (activeType !== DEFAULT_TYPE) {
@@ -1275,14 +1273,28 @@ function renderActiveFilters() {
     `);
   }
 
+  // Show Clear Filters button when filters are active
+  if (chips.length > 0) {
+    chips.push(`
+      <button
+        type="button"
+        class="outline-button"
+        data-clear="all"
+        aria-label="Clear all filters"
+      >
+        Clear Filters
+        <i data-lucide="x"></i>
+      </button>
+    `);
+  }
 
   elements.activeFilters.innerHTML = chips.length
     ? chips.join("")
     : "<span>Browse all services</span>";
 
-
   refreshIcons();
 }
+
 
 
 /* =========================================================
@@ -1579,9 +1591,14 @@ if (elements.activeFilters) {
       const filterName = button.dataset.clear;
 
 
-      if (filterName === "search") {
-        activeSearch = "";
-      }
+      if (filterName === "all") {
+  resetFilters();
+  return;
+}
+
+if (filterName === "search") {
+  activeSearch = "";
+}
 
       else if (filterName === "category") {
         activeCategory = DEFAULT_CATEGORY;
