@@ -2823,3 +2823,72 @@ textarea:focus-visible {
         font-size: 8px;
     }
 }
+
+
+/* =========================================================
+   SEVASETU - ACCESSIBILITY CONTRAST FIX
+   ========================================================= */
+
+/* Header tagline */
+.brand-copy small {
+    color: #52627a;
+}
+
+/* Hero section labels */
+.eyebrow,
+.section-kicker {
+    color: #315ca8;
+}
+
+/* Hero floating cards */
+.floating-card small {
+    color: #52627a;
+}
+
+/* Main illustration subtitle */
+.hub-card > span {
+    color: #52627a;
+}
+
+/* Section descriptions */
+.section-heading p {
+    color: #52627a;
+}
+
+/* Category card descriptions */
+.category-card > small {
+    color: #52627a;
+}
+
+/* Service category labels */
+.service-category {
+    color: #52627a;
+}
+
+/* Guidance labels */
+.guide-label {
+    color: #52627a;
+}
+
+/* Guidance descriptions */
+.guide-card p {
+    color: #52627a;
+}
+
+/* Improve other muted supporting text */
+.hero-trust span,
+.hero-stat span,
+.directory-count,
+.directory-footer,
+.empty-state p {
+    color: #52627a;
+}
+
+/* Search hint text */
+.search-hints {
+    color: #52627a;
+}
+
+/* =========================================================
+   END ACCESSIBILITY CONTRAST FIX
+   ========================================================= */
