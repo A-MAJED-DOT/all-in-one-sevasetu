@@ -183,13 +183,13 @@ const SERVICES = [
     keywords: "national scholarship portal nsp student scholarship"
   },
   {
-    name: "Ayushman Bharat PM-JAY",
-  description: "Official information about Ayushman Bharat PM-JAY, eligibility, health coverage and beneficiary services.",
-  category: "Government",
+  name: "Ayushman Bharat PM-JAY",
+  description: "Check Ayushman Bharat PM-JAY eligibility and access beneficiary health coverage services.",
+  category: "Healthcare",
   type: "Government",
-  url: "https://pmjay.gov.in/",
-  keywords: "ayushman bharat pmjay health card health insurance eligibility",
-  },
+  url: "https://beneficiary.nha.gov.in/",
+  keywords: "ayushman bharat pmjay health card health insurance eligibility beneficiary आयुष्मान"
+},
   {
     name: "MahaDBT",
     description: "Maharashtra government scholarship and benefit application portal.",
@@ -706,16 +706,13 @@ const SERVICES = [
     keywords: "enam mandi agriculture market किसान बाजार शेतमाल बाजार"
   },
   {
-    name: "mKisan Portal",
-    description: "Government of India agriculture portal providing farmers with crop-related advisories, SMS alerts and agricultural information.",
-    category: "Agriculture", type: "Government",
-    url: "https://mkisan.gov.in/",
-    keywords: [
-      "mkisan", "m kisan", "m-kisan", "m kisan portal",
-      "farmer", "farmers", "agriculture", "crop advisory",
-      "किसान", "शेतकरी", "शेती", "कृषी"
-    ]
-  },
+  name: "mKisan Portal",
+  description: "Government of India agriculture portal providing farmers with crop-related advisories, SMS alerts and agricultural information.",
+  category: "Agriculture",
+  type: "Government",
+  url: "https://mkisan.gov.in/",
+  keywords: "mkisan m kisan m-kisan m kisan portal farmer farmers agriculture crop advisory किसान शेतकरी शेती कृषी"
+},
   {
     name: "Kisan Call Centre",
     description: "Get agriculture-related assistance in your language. Toll-free number: 1800-180-1551.",
@@ -1484,10 +1481,474 @@ const SERVICES = [
     keywords: "msme incubation innovation startup business idea entrepreneurship"
   },
 
+  // =====================================================
+  // 181 TO 230 — 50 NEW SERVICE LISTINGS
+  // =====================================================
 
+  // ================= GOVERNMENT SERVICES =================
 
+  // 181
+  {
+    name: "eGramSwaraj",
+    description: "Access digital Panchayat planning, accounting, development activities and progress monitoring services.",
+    category: "Government", type: "Government",
+    url: "https://egramswaraj.gov.in/",
+    keywords: "egramswaraj gram panchayat village development panchayat accounting rural governance ग्राम पंचायत"
+  },
+
+  // 182
+  {
+    name: "MGNREGA",
+    description: "Access information about rural employment, job cards, work demand and employment records.",
+    category: "Government", type: "Government",
+    url: "https://nrega.dord.gov.in/",
+    keywords: "mgnrega mnrega nrega rural employment job card rojgar guarantee ग्रामीण रोजगार मनरेगा"
+  },
+
+  // 183
+  {
+    name: "PM Awas Yojana Gramin",
+    description: "Explore rural housing scheme information, beneficiary details and housing assistance.",
+    category: "Government", type: "Government",
+    url: "https://pmayg.dord.gov.in/",
+    keywords: "pmayg pm awas yojana gramin rural housing home beneficiary आवास योजना घर"
+  },
+
+  // 184
+  {
+    name: "National Social Assistance Programme",
+    description: "Access information about government social assistance and pension schemes for eligible beneficiaries.",
+    category: "Government", type: "Government",
+    url: "https://nsap.dord.gov.in/",
+    keywords: "nsap social assistance pension old age widow disability government support वृद्धावस्था पेंशन"
+  },
+
+  // 185
+  {
+    name: "Pradhan Mantri Gram Sadak Yojana",
+    description: "Explore rural road connectivity projects, scheme information and related services.",
+    category: "Government", type: "Government",
+    url: "https://pmgsy.nic.in/",
+    keywords: "pmgsy rural road village connectivity gram sadak yojana ग्रामीण सड़क"
+  },
+
+  // 186
+  {
+    name: "DAY National Rural Livelihoods Mission",
+    description: "Find information about rural self-help groups, livelihood development and community programmes.",
+    category: "Government", type: "Government",
+    url: "https://nrlm.dord.gov.in/",
+    keywords: "day nrlm aajeevika self help group shg rural livelihood women empowerment आजीविका"
+  },
+
+  // 187
+  {
+    name: "CARA Adoption Portal",
+    description: "Access official information and procedures for legal adoption in India.",
+    category: "Government", type: "Government",
+    url: "https://cara.wcd.gov.in/",
+    keywords: "cara adoption child adoption adoptive parents legal adoption बाल दत्तक ग्रहण"
+  },
+
+  // 188
+  {
+    name: "Poshan Tracker",
+    description: "Access information about nutrition services and related programmes for eligible beneficiaries.",
+    category: "Government", type: "Government",
+    url: "https://poshantracker.in/",
+    keywords: "poshan tracker nutrition anganwadi child health women children पोषण आंगनवाड़ी"
+  },
+
+  // ================= EDUCATION =================
+
+  // 189
+  {
+    name: "National Institutional Ranking Framework",
+    description: "Explore official rankings of Indian universities, colleges and higher education institutions.",
+    category: "Education", type: "Government",
+    url: "https://www.nirfindia.org/",
+    keywords: "nirf college ranking university institute education best colleges"
+  },
+
+  // 190
+  {
+    name: "AISHE",
+    description: "Access All India Survey on Higher Education information, reports and institutional data.",
+    category: "Education", type: "Government",
+    url: "https://aishe.gov.in/",
+    keywords: "aishe higher education survey college university statistics institutional data"
+  },
+
+  // 191
+  {
+    name: "National Anti-Ragging Portal",
+    description: "Access anti-ragging information, student support resources and complaint facilities.",
+    category: "Education", type: "Government",
+    url: "https://antiragging.in/",
+    keywords: "anti ragging student complaint college university helpline ragging prevention"
+  },
+
+  // 192
+  {
+    name: "SATHEE Learning Portal",
+    description: "Explore free learning resources and preparation support for competitive entrance examinations.",
+    category: "Education", type: "Government",
+    url: "https://sathee.iitk.ac.in/",
+    keywords: "sathee iit kanpur jee neet entrance exam preparation free learning"
+  },
+
+  // 193
+  {
+    name: "Vidyanjali",
+    description: "Explore the government initiative connecting volunteers and contributors with schools.",
+    category: "Education", type: "Government",
+    url: "https://vidyanjali.education.gov.in/",
+    keywords: "vidyanjali school education volunteer school development teaching support"
+  },
+
+  // 194
+  {
+    name: "PM eVIDYA",
+    description: "Discover digital education resources and learning initiatives for students and teachers.",
+    category: "Education", type: "Government",
+    url: "https://pmevidya.education.gov.in/",
+    keywords: "pm evidya digital education online learning students teachers school"
+  },
+
+  // 195
+  {
+    name: "Shodhganga",
+    description: "Search and access Indian university research theses and doctoral dissertations.",
+    category: "Education", type: "Government",
+    url: "https://shodhganga.inflibnet.ac.in/",
+    keywords: "shodhganga research thesis phd dissertation university academic research"
+  },
+
+  // ================= JOBS =================
+
+  // 196
+  {
+    name: "Maharashtra Employment Exchange",
+    description: "Access Maharashtra employment exchange registration and job-related services.",
+    category: "Jobs", type: "Government",
+    url: "https://rojgar.mahaswayam.gov.in/#/home/index",
+    keywords: "maharashtra rojgar employment exchange job registration job seeker महाराष्ट्र रोजगार"
+  },
+
+  // 197
+  {
+    name: "Gujarat Anubandham",
+    description: "Explore Gujarat employment registration, job matching and career opportunities.",
+    category: "Jobs", type: "Government",
+    url: "https://anubandham.gujarat.gov.in/",
+    keywords: "anubandham gujarat employment exchange job seeker recruitment rojgar"
+  },
+
+  // 198
+  {
+    name: "Kerala Employment Exchange",
+    description: "Access Kerala employment registration, candidate services and job-related information.",
+    category: "Jobs", type: "Government",
+    url: "https://www.employment.kerala.gov.in/",
+    keywords: "kerala employment exchange registration jobs candidates recruitment"
+  },
+
+  // 199
+  {
+    name: "Haryana Employment Exchange",
+    description: "Explore Haryana employment registration and government employment exchange services.",
+    category: "Jobs", type: "Government",
+    url: "https://www.hrex.gov.in/",
+    keywords: "haryana hrex employment exchange registration jobs rojgar"
+  },
+
+  // 200
+  {
+    name: "Rajasthan Employment Exchange",
+    description: "Access Rajasthan employment registration and job seeker services.",
+    category: "Jobs", type: "Government",
+    url: "https://rajemployment.rajasthan.gov.in/",
+    keywords: "rajasthan employment exchange job registration rojgar recruitment"
+  },
+
+  // 201
+  {
+    name: "DDU-GKY Rozgar Manch",
+    description: "Explore employment opportunities for candidates trained under the rural skill development programme.",
+    category: "Jobs", type: "Government",
+    url: "https://kaushalbharat.gov.in/site/rozgar-manch",
+    keywords: "ddu gky rozgar manch rural jobs trained candidates employment livelihood"
+  },
+
+  // ================= BANKING & FINANCE =================
+
+  // 202
+  {
+    name: "Pradhan Mantri Jan-Dhan Yojana",
+    description: "Access financial inclusion scheme information, basic bank account details and beneficiary resources.",
+    category: "Banking", type: "Government",
+    url: "https://pmjdy.gov.in/",
+    keywords: "pmjdy jan dhan yojana bank account financial inclusion zero balance जन धन योजना"
+  },
+
+  // 203
+  {
+    name: "JanSamarth Portal",
+    description: "Discover and apply for eligible credit-linked government schemes through a unified platform.",
+    category: "Banking", type: "Government",
+    url: "https://www.jansamarth.in/",
+    keywords: "jansamarth government loan credit linked scheme business agriculture subsidy"
+  },
+
+  // 204
+  {
+    name: "Jan Suraksha",
+    description: "Explore government-supported social security insurance and pension scheme information.",
+    category: "Banking", type: "Government",
+    url: "https://jansuraksha.gov.in/",
+    keywords: "jan suraksha pmjjby pmsby apy insurance pension social security"
+  },
+
+  // 205
+  {
+    name: "NPS Trust",
+    description: "Access National Pension System information, subscriber resources and pension-related services.",
+    category: "Banking", type: "Government",
+    url: "https://npstrust.org.in/",
+    keywords: "nps national pension system pension retirement investment subscriber"
+  },
+
+  // 206
+  {
+    name: "DICGC",
+    description: "Learn about deposit insurance and protection for eligible bank depositors in India.",
+    category: "Banking", type: "Government",
+    url: "https://www.dicgc.org.in/",
+    keywords: "dicgc deposit insurance bank deposits protection rbi savings account"
+  },
+
+  // 207
+  {
+    name: "RBI Sachet Portal",
+    description: "Access financial awareness resources and report suspected illegal deposit-taking activities.",
+    category: "Banking", type: "Government",
+    url: "https://sachet.rbi.org.in/",
+    keywords: "rbi sachet financial fraud illegal deposits complaint money schemes"
+  },
+
+  // ================= HEALTHCARE =================
+
+  // 208
+  {
+    name: "National Health Mission",
+    description: "Explore national health programmes, public health initiatives and healthcare resources.",
+    category: "Healthcare", type: "Government",
+    url: "https://nhm.gov.in/",
+    keywords: "nhm national health mission public health healthcare programmes india"
+  },
+
+  // 209
+  {
+    name: "NOTTO",
+    description: "Access official information about organ and tissue donation, transplantation and related services.",
+    category: "Healthcare", type: "Government",
+    url: "https://notto.mohfw.gov.in/",
+    keywords: "notto organ donation tissue transplant donor registration organ donation"
+  },
+
+  // 210
+  {
+    name: "U-WIN Vaccination Platform",
+    description: "Access vaccination-related services and information for eligible beneficiaries.",
+    category: "Healthcare", type: "Government",
+    url: "https://uwin.mohfw.gov.in/",
+    keywords: "uwin vaccination immunization child vaccine pregnant women health"
+  },
+
+  // 211
+  {
+    name: "Reproductive and Child Health Portal",
+    description: "Access reproductive, maternal and child health programme information and services.",
+    category: "Healthcare", type: "Government",
+    url: "https://rch.nhm.gov.in/RCH/",
+    keywords: "rch reproductive child health maternal pregnancy newborn mother healthcare"
+  },
+
+  // 212
+  {
+    name: "Health Management Information System",
+    description: "Explore national health programme monitoring and health information resources.",
+    category: "Healthcare", type: "Government",
+    url: "https://hmis.mohfw.gov.in/",
+    keywords: "hmis health management information system health data statistics"
+  },
+
+  // 213
+  {
+    name: "Central Drugs Standard Control Organisation",
+    description: "Access official drug regulatory information, approvals and pharmaceutical compliance resources.",
+    category: "Healthcare", type: "Government",
+    url: "https://cdsco.gov.in/",
+    keywords: "cdsco drug control medicine approval pharmaceutical medical devices drug regulator"
+  },
+
+  // 214
+  {
+    name: "Nikshay TB Portal",
+    description: "Access tuberculosis programme information and related patient and healthcare services.",
+    category: "Healthcare", type: "Government",
+    url: "https://nikshay.in/",
+    keywords: "nikshay tuberculosis tb treatment patient notification healthcare tb programme"
+  },
+
+  // ================= DIGITAL SERVICES =================
+
+  // 215
+  {
+    name: "National Single Window System",
+    description: "Discover and apply for business approvals and regulatory clearances through a unified platform.",
+    category: "Digital", type: "Government",
+    url: "https://www.nsws.gov.in/",
+    keywords: "nsws national single window system business approvals company registration clearances"
+  },
+
+  // 216
+  {
+    name: "PARIVESH Portal",
+    description: "Access online environmental, forest and wildlife clearance application services.",
+    category: "Digital", type: "Government",
+    url: "https://parivesh.nic.in/",
+    keywords: "parivesh environment clearance forest wildlife environmental approval"
+  },
+
+  // 217
+  {
+    name: "eSampada",
+    description: "Access government estate services, accommodation information and related online facilities.",
+    category: "Digital", type: "Government",
+    url: "https://esampada.mohua.gov.in/",
+    keywords: "esampada government accommodation estate booking quarters government housing"
+  },
+
+  // 218
+  {
+    name: "FASTag Portal",
+    description: "Access FASTag account services, recharge facilities and related highway toll information.",
+    category: "Digital", type: "Public Sector",
+    url: "https://fastag.ihmcl.com/",
+    keywords: "fastag recharge toll plaza highway tag balance vehicle ihmc"
+  },
+
+  // 219
+  {
+    name: "BharatKosh",
+    description: "Make eligible non-tax payments to government departments through the official payment portal.",
+    category: "Digital", type: "Government",
+    url: "https://bharatkosh.gov.in/",
+    keywords: "bharatkosh government payment non tax receipt online treasury payment"
+  },
+
+  // 220
+  {
+    name: "eChallan Parivahan",
+    description: "Check traffic challans and access online challan payment services.",
+    category: "Digital", type: "Government",
+    url: "https://echallan.parivahan.gov.in/",
+    keywords: "echallan traffic challan vehicle fine online payment parivahan"
+  },
+
+  // 221
+  {
+    name: "Startup India",
+    description: "Explore startup recognition, entrepreneurship resources and government startup initiatives.",
+    category: "Digital", type: "Government",
+    url: "https://www.startupindia.gov.in/",
+    keywords: "startup india entrepreneur startup recognition business innovation funding"
+  },
+
+  // 222
+  {
+    name: "India Meteorological Department",
+    description: "Access weather forecasts, rainfall updates, warnings and meteorological information.",
+    category: "Digital", type: "Government",
+    url: "https://mausam.imd.gov.in/",
+    keywords: "imd mausam weather forecast rain temperature cyclone warning मौसम बारिश"
+  },
+
+  // ================= AGRICULTURE =================
+
+  // 223
+  {
+    name: "Agrimachinery Portal",
+    description: "Access agricultural machinery information, mechanisation services and eligible subsidy resources.",
+    category: "Agriculture", type: "Government",
+    url: "https://agrimachinery.nic.in/",
+    keywords: "agrimachinery farm machinery mechanization equipment subsidy agriculture farming"
+  },
+
+  // 224
+  {
+    name: "Kisan Rin Portal",
+    description: "Access information and services related to agricultural credit and the Kisan Credit Card ecosystem.",
+    category: "Agriculture", type: "Government",
+    url: "https://fasalrin.gov.in/",
+    keywords: "kisan rin portal kcc kisan credit card agriculture loan farmer credit"
+  },
+
+  // 225
+  {
+    name: "Mission for Integrated Development of Horticulture",
+    description: "Explore government support and programme information for horticulture development.",
+    category: "Agriculture", type: "Government",
+    url: "https://midh.gov.in/",
+    keywords: "midh horticulture fruit vegetable flowers nursery farming agriculture बागवानी"
+  },
+
+  // 226
+  {
+    name: "Pradhan Mantri Krishi Sinchayee Yojana",
+    description: "Access information about irrigation development and water-use efficiency programmes for farmers.",
+    category: "Agriculture", type: "Government",
+    url: "https://pmksy.gov.in/",
+    keywords: "pmksy irrigation water conservation drip irrigation sprinkler farming सिंचाई"
+  },
+
+  // 227
+  {
+    name: "Agriculture Infrastructure Fund",
+    description: "Explore financing support and scheme information for eligible agricultural infrastructure projects.",
+    category: "Agriculture", type: "Government",
+    url: "https://agriinfra.dac.gov.in/",
+    keywords: "agriculture infrastructure fund aif warehouse cold storage farmer business loan"
+  },
+
+  // 228
+  {
+    name: "Indian Council of Agricultural Research",
+    description: "Explore agricultural research, education, technologies and farmer-focused resources.",
+    category: "Agriculture", type: "Government",
+    url: "https://icar.gov.in/",
+    keywords: "icar agriculture research farming technology crops institute किसान कृषि अनुसंधान"
+  },
+
+  // 229
+  {
+    name: "APEDA",
+    description: "Access agricultural and processed food export information, registration and trade resources.",
+    category: "Agriculture", type: "Government",
+    url: "https://apeda.gov.in/",
+    keywords: "apeda agricultural export food export exporter registration international trade"
+  },
+
+  // 230
+  {
+    name: "PM Formalisation of Micro Food Processing Enterprises",
+    description: "Explore government support and resources for eligible micro food processing businesses.",
+    category: "Agriculture", type: "Government",
+    url: "https://pmfme.mofpi.gov.in/",
+    keywords: "pmfme food processing micro enterprise business subsidy food industry entrepreneur"
+  },
 ];
-
 
 
 /* =========================================================
