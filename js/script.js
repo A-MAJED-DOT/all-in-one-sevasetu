@@ -801,7 +801,689 @@ const SERVICES = [
     category: "Government", type: "Government",
     url: "https://state.bihar.gov.in/",
     keywords: "bihar state government"
-  }
+  },
+
+
+  // =====================================================
+  // 109 TO 150 — 41 NEW VERIFIED SERVICE LISTINGS
+  // =====================================================
+
+  // ================= GOVERNMENT SERVICES =================
+
+  // 110
+  {
+    name: "MahaFood",
+    description: "Maharashtra Food, Civil Supplies and Consumer Protection Department services.",
+    category: "Government", type: "Government",
+    url: "https://mahafood.gov.in/en/",
+    keywords: "mahafood ration food civil supplies maharashtra महाराष्ट्र अन्न पुरवठा"
+  },
+
+  // 111
+  {
+    name: "Maharashtra Ration Card Management System",
+    description: "Apply for ration card services, corrections and other ration-related requests in Maharashtra.",
+    category: "Government", type: "Government",
+    url: "https://rcms.mahafood.gov.in/",
+    keywords: "rcms ration card new application correction status महाराष्ट्र शिधापत्रिका"
+  },
+
+  // 112
+  {
+    name: "MahaBhumi Land Records",
+    description: "Access Maharashtra land records, digitally signed 7/12 extracts and property records.",
+    category: "Government", type: "Government",
+    url: "https://mahabhumi.gov.in/",
+    keywords: "mahabhumi land records 7 12 satbara 8a property card महाराष्ट्र जमीन अभिलेख"
+  },
+
+  // 113
+  {
+    name: "e-Chawadi Citizen Portal",
+    description: "Access the Maharashtra citizen portal for online land revenue payments.",
+    category: "Government", type: "Government",
+    url: "https://echawadicitizen.mahabhumi.gov.in/",
+    keywords: "e chawadi echawadi land revenue payment maharashtra ई चावडी"
+  },
+
+  // 114
+  {
+    name: "e-Mojni Maharashtra",
+    description: "Access online land measurement application services in Maharashtra.",
+    category: "Government", type: "Government",
+    url: "https://emojni.mahabhumi.gov.in/citizensite/pgLogin.aspx",
+    keywords: "e mojni land measurement survey maharashtra जमीन मोजणी"
+  },
+
+  // 115
+  {
+    name: "IGR Maharashtra",
+    description: "Official Registration and Stamps Department portal for property registration and stamp duty services.",
+    category: "Government", type: "Government",
+    url: "https://igrmaharashtra.gov.in/Home",
+    keywords: "igr registration stamps property registration stamp duty महाराष्ट्र नोंदणी"
+  },
+
+  // 116
+  {
+    name: "Maharashtra RTI Online",
+    description: "File Right to Information applications and first appeals for Maharashtra government public authorities.",
+    category: "Government", type: "Government",
+    url: "https://rtionline.maharashtra.gov.in/",
+    keywords: "maharashtra rti online right to information application माहिती अधिकार"
+  },
+
+  // 117
+  {
+    name: "Maharashtra e-Tender",
+    description: "Find government tenders and procurement opportunities in Maharashtra.",
+    category: "Government", type: "Government",
+    url: "https://mahatenders.gov.in/nicgep/app",
+    keywords: "mahatenders e tender government tender contract महाराष्ट्र निविदा"
+  },
+
+  // 118
+  {
+    name: "MahaVitaran",
+    description: "Access Maharashtra electricity services, bill payments, new connections and consumer support.",
+    category: "Digital", type: "Public Sector",
+    url: "https://www.mahadiscom.in/en/home/",
+    keywords: "mahavitaran msedcl electricity bill light bill new connection power महाराष्ट्र वीज बिल"
+  },
+
+  // 119
+  {
+    name: "Brihanmumbai Municipal Corporation",
+    description: "Official BMC portal for Mumbai municipal information and citizen services.",
+    category: "Government", type: "Government",
+    url: "https://www.mcgm.gov.in/irj/portal/anonymous",
+    keywords: "bmc mumbai municipal corporation civic services मुंबई महानगरपालिका"
+  },
+
+  // 120
+  {
+    name: "Maharashtra Grievance Redressal Portal",
+    description: "Register and track complaints related to Maharashtra government services.",
+    category: "Government", type: "Government",
+    url: "https://grievances.maharashtra.gov.in/en",
+    keywords: "maharashtra grievance complaint track token aaple sarkar तक्रार"
+  },
+
+  // 121
+  {
+    name: "UDID Disability Card",
+    description: "Apply for a Unique Disability ID card and disability certificate.",
+    category: "Government", type: "Government",
+    url: "https://swavlambancard.gov.in/",
+    keywords: "udid disability card certificate swavlamban divyang दिव्यांग प्रमाणपत्र"
+  },
+
+  // 122
+  {
+    name: "Jeevan Pramaan",
+    description: "Generate and access Digital Life Certificates for eligible pensioners.",
+    category: "Government", type: "Government",
+    url: "https://jeevanpramaan.gov.in/",
+    keywords: "jeevan pramaan digital life certificate pensioner pension जीवन प्रमाण"
+  },
+
+  // 123
+  {
+    name: "National Government Services Portal",
+    description: "Discover government services and online application resources across India.",
+    category: "Government", type: "Government",
+    url: "https://services.india.gov.in/",
+    keywords: "national government services india online citizen portal सरकारी सेवा"
+  },
+
+  // 124
+  {
+    name: "Open Government Data Platform",
+    description: "Explore and download datasets published by Indian government departments.",
+    category: "Digital", type: "Government",
+    url: "https://data.gov.in/",
+    keywords: "open government data datasets statistics india data portal"
+  },
+
+  // 125
+  {
+    name: "E-Way Bill Portal",
+    description: "Generate and manage electronic way bills for applicable goods transportation.",
+    category: "Digital", type: "Government",
+    url: "https://ewaybillgst.gov.in/",
+    keywords: "e way bill ewaybill gst goods transport invoice tax"
+  },
+
+  // ================= EDUCATION =================
+
+  // 126
+  {
+    name: "National Institute of Open Schooling",
+    description: "Explore open schooling admissions, examinations and student services.",
+    category: "Education", type: "Government",
+    url: "https://nios.ac.in/",
+    keywords: "nios open schooling admission 10th 12th exam राष्ट्रीय मुक्त विद्यालय"
+  },
+
+  // 127
+  {
+    name: "NPTEL",
+    description: "Learn from online courses offered by IITs and IISc.",
+    category: "Education", type: "Government",
+    url: "https://nptel.ac.in/",
+    keywords: "nptel iit online courses engineering science certificate"
+  },
+
+  // 128
+  {
+    name: "Kendriya Vidyalaya Sangathan",
+    description: "Access Kendriya Vidyalaya information, admission notices and student resources.",
+    category: "Education", type: "Government",
+    url: "https://kvsangathan.nic.in/",
+    keywords: "kvs kendriya vidyalaya school admission केंद्रीय विद्यालय"
+  },
+
+  // 129
+  {
+    name: "eGyanKosh",
+    description: "Explore digital study materials and learning resources from IGNOU and other institutions.",
+    category: "Education", type: "Government",
+    url: "https://egyankosh.ac.in/",
+    keywords: "egyankosh ignou study material distance education digital library"
+  },
+
+  // 130
+  {
+    name: "National Academic Depository",
+    description: "Access and verify digitised academic certificates, degrees and marksheets.",
+    category: "Education", type: "Government",
+    url: "https://nad.gov.in/",
+    keywords: "nad academic depository degree certificate marksheet verification"
+  },
+
+  // 131
+  {
+    name: "National Council for Teacher Education",
+    description: "Access teacher education regulations, recognised institution information and services.",
+    category: "Education", type: "Government",
+    url: "https://web.ncte.gov.in/en",
+    keywords: "ncte teacher education b ed college recognition शिक्षक प्रशिक्षण"
+  },
+
+  // 132
+  {
+    name: "Academic Bank of Credits",
+    description: "Access the academic credit account and related higher education services.",
+    category: "Education", type: "Government",
+    url: "https://abc.gov.in/",
+    keywords: "academic bank credits abc apaar student credit higher education"
+  },
+
+  // 133
+  {
+    name: "Medical Counselling Committee",
+    description: "Access NEET UG and PG medical counselling information, schedules and allotment services.",
+    category: "Education", type: "Government",
+    url: "https://mcc.nic.in/",
+    keywords: "mcc neet counselling mbbs bds medical admission seat allotment"
+  },
+
+  // ================= JOBS =================
+
+  // 134
+  {
+    name: "Institute of Banking Personnel Selection",
+    description: "Find banking recruitment notifications, examinations and candidate services.",
+    category: "Jobs", type: "Government",
+    url: "https://www.ibps.in/",
+    keywords: "ibps bank jobs po clerk rrb recruitment banking exam"
+  },
+
+  // 135
+  {
+    name: "RRB Apply",
+    description: "Access online application services for Railway Recruitment Board examinations.",
+    category: "Jobs", type: "Government",
+    url: "https://www.rrbapply.gov.in/",
+    keywords: "rrb apply railway recruitment registration railway jobs"
+  },
+
+  // 136
+  {
+    name: "AFCAT",
+    description: "Access Indian Air Force Common Admission Test recruitment and candidate information.",
+    category: "Jobs", type: "Government",
+    url: "https://afcat.cdac.in/",
+    keywords: "afcat air force recruitment flying ground duty defence jobs"
+  },
+
+  // 137
+  {
+    name: "Indian Coast Guard Recruitment",
+    description: "Explore Indian Coast Guard recruitment notifications and application information.",
+    category: "Jobs", type: "Government",
+    url: "https://joinindiancoastguard.cdac.in/",
+    keywords: "indian coast guard recruitment navik yantrik defence jobs"
+  },
+
+  // ================= BANKING & FINANCE =================
+
+  // 138
+  {
+    name: "NABARD",
+    description: "Explore rural development, agriculture finance and institutional support services.",
+    category: "Banking", type: "Public Sector",
+    url: "https://www.nabard.org/",
+    keywords: "nabard rural development agriculture finance kisan loan"
+  },
+
+  // 139
+  {
+    name: "SIDBI",
+    description: "Access financial support and development resources for micro, small and medium enterprises.",
+    category: "Banking", type: "Public Sector",
+    url: "https://www.sidbi.in/en/",
+    keywords: "sidbi msme business loan small industries finance"
+  },
+
+  // 140
+  {
+    name: "Life Insurance Corporation of India",
+    description: "Explore LIC insurance plans, policy services and customer facilities.",
+    category: "Banking", type: "Public Sector",
+    url: "https://www.licindia.in/",
+    keywords: "lic life insurance policy premium claim customer services"
+  },
+
+  // 141
+  {
+    name: "SEBI",
+    description: "Access securities market information, investor resources and complaint services.",
+    category: "Banking", type: "Government",
+    url: "https://www.sebi.gov.in/",
+    keywords: "sebi stock market investor protection securities complaint"
+  },
+
+  // 142
+  {
+    name: "IRDAI",
+    description: "Access insurance regulator information, consumer resources and insurance-related updates.",
+    category: "Banking", type: "Government",
+    url: "https://irdai.gov.in/",
+    keywords: "irdai insurance regulator insurance complaint policyholder"
+  },
+
+  // ================= HEALTHCARE =================
+
+  // 143
+  {
+    name: "Online Registration System",
+    description: "Book appointments at participating government hospitals and access patient services.",
+    category: "Healthcare", type: "Government",
+    url: "https://ors.gov.in/",
+    keywords: "ors hospital online registration appointment opd government hospital"
+  },
+
+  // 144
+  {
+    name: "e-RaktKosh",
+    description: "Find blood availability, blood centres and blood donation information across India.",
+    category: "Healthcare", type: "Government",
+    url: "https://www.eraktkosh.mohfw.gov.in/eraktkoshPortal/",
+    keywords: "eraktkosh blood bank blood availability donor donation रक्त बैंक"
+  },
+
+  // 145
+  {
+    name: "Central Government Health Scheme",
+    description: "Access CGHS healthcare information and services for eligible beneficiaries.",
+    category: "Healthcare", type: "Government",
+    url: "https://cghs.mohfw.gov.in/",
+    keywords: "cghs central government health scheme card hospital beneficiary"
+  },
+
+  // ================= AGRICULTURE =================
+
+  // 146
+  {
+    name: "Pradhan Mantri Fasal Bima Yojana",
+    description: "Access crop insurance registration, policy information and claim-related services.",
+    category: "Agriculture", type: "Government",
+    url: "https://pmfby.gov.in/",
+    keywords: "pmfby crop insurance farmer fasal bima claim प्रधानमंत्री फसल बीमा"
+  },
+
+  // 147
+  {
+    name: "AGMARKNET",
+    description: "Explore agricultural market prices, commodity arrivals and market information.",
+    category: "Agriculture", type: "Government",
+    url: "https://agmarknet.gov.in/",
+    keywords: "agmarknet mandi market price crop arrivals agriculture बाजार भाव"
+  },
+
+  // 148
+  {
+    name: "Farmers Portal",
+    description: "Find agriculture information, crop resources, schemes and farmer support services.",
+    category: "Agriculture", type: "Government",
+    url: "https://farmer.gov.in/",
+    keywords: "farmers portal crop seeds fertilizer pesticides schemes किसान पोर्टल शेतकरी"
+  },
+
+  // 149
+  {
+    name: "PM Kisan Maandhan Yojana",
+    description: "Explore the voluntary pension scheme for eligible small and marginal farmers.",
+    category: "Agriculture", type: "Government",
+    url: "https://pmkmy.gov.in/",
+    keywords: "pm kisan maandhan pmkmy farmer pension किसान मानधन शेतकरी पेन्शन"
+  },
+
+  // 150
+  {
+    name: "Pradhan Mantri Matsya Sampada Yojana",
+    description: "Explore government schemes and support for fisheries and fish farmers.",
+    category: "Agriculture", type: "Government",
+    url: "https://pmmsy.dof.gov.in/",
+    keywords: "pmmsy fisheries fish farmer fish farming matsya sampada मत्स्य पालन"
+  },
+
+  // =====================================================
+  // 151 TO 166 — 16 NEW SERVICE LISTINGS
+  // =====================================================
+
+  // ================= HEALTHCARE =================
+
+  // 151
+  {
+    name: "Ayushman Bharat Beneficiary Portal",
+    description: "Check Ayushman Bharat PM-JAY eligibility and access beneficiary services.",
+    category: "Healthcare", type: "Government",
+    url: "https://beneficiary.nha.gov.in/",
+    keywords: "ayushman beneficiary portal pmjay eligibility health card आयुष्मान लाभार्थी"
+  },
+
+  // 152
+  {
+    name: "National Health Authority",
+    description: "Explore national health programmes, digital health initiatives and healthcare information.",
+    category: "Healthcare", type: "Government",
+    url: "https://nha.gov.in/",
+    keywords: "nha national health authority india health schemes"
+  },
+
+  // ================= EDUCATION =================
+
+  // 153
+  {
+    name: "CUET UG",
+    description: "Access the official Common University Entrance Test undergraduate examination portal.",
+    category: "Education", type: "Government",
+    url: "https://cuet.nta.nic.in/",
+    keywords: "cuet ug nta university entrance exam admission"
+  },
+
+  // 154
+  {
+    name: "JEE Main",
+    description: "Access Joint Entrance Examination Main information, applications and candidate services.",
+    category: "Education", type: "Government",
+    url: "https://jeemain.nta.nic.in/",
+    keywords: "jee main engineering entrance exam nta iit admission"
+  },
+
+  // 155
+  {
+    name: "UGC NET",
+    description: "Access UGC National Eligibility Test notifications, applications and examination updates.",
+    category: "Education", type: "Government",
+    url: "https://ugcnet.nta.nic.in/",
+    keywords: "ugc net nta assistant professor research fellowship exam"
+  },
+
+  // 156
+  {
+    name: "National Apprenticeship Training Scheme",
+    description: "Explore apprenticeship training opportunities and registration for eligible graduates and diploma holders.",
+    category: "Education", type: "Government",
+    url: "https://nats.education.gov.in/",
+    keywords: "nats apprenticeship training diploma graduate student"
+  },
+
+  // ================= JOBS & SKILL DEVELOPMENT =================
+
+  // 157
+  {
+    name: "Apprenticeship India",
+    description: "Register and explore apprenticeship opportunities under the National Apprenticeship Promotion Scheme.",
+    category: "Jobs", type: "Government",
+    url: "https://www.apprenticeshipindia.gov.in/",
+    keywords: "apprenticeship india apprenticeship jobs training aps"
+  },
+
+  // 158
+  {
+    name: "Skill India Digital Hub",
+    description: "Discover skill development courses, certifications, training centres and career opportunities.",
+    category: "Jobs", type: "Government",
+    url: "https://www.skillindiadigital.gov.in/",
+    keywords: "skill india digital hub sidh skill training courses certification"
+  },
+
+  // ================= GOVERNMENT SERVICES =================
+
+  // 159
+  {
+    name: "myScheme",
+    description: "Discover central and state government schemes based on eligibility and benefits.",
+    category: "Government", type: "Government",
+    url: "https://www.myscheme.gov.in/",
+    keywords: "myscheme government yojana scheme eligibility benefits सरकारी योजना"
+  },
+
+  // 160
+  {
+    name: "PM Vishwakarma",
+    description: "Access scheme information and support for eligible traditional artisans and craftspeople.",
+    category: "Government", type: "Government",
+    url: "https://pmvishwakarma.gov.in/",
+    keywords: "pm vishwakarma artisan craftsman traditional worker scheme कारीगर"
+  },
+
+  // 161
+  {
+    name: "Central Public Procurement Portal",
+    description: "Find central government tender notices and public procurement opportunities.",
+    category: "Government", type: "Government",
+    url: "https://eprocure.gov.in/eprocure/app",
+    keywords: "cppp central public procurement portal government tender eprocurement"
+  },
+
+  // 162
+  {
+    name: "India Code",
+    description: "Search central and state legislation, acts, rules and legal documents.",
+    category: "Government", type: "Government",
+    url: "https://www.indiacode.nic.in/",
+    keywords: "india code laws acts legislation legal documents kanoon"
+  },
+
+  // ================= DIGITAL SERVICES =================
+
+  // 163
+  {
+    name: "MeriPehchaan",
+    description: "Use the Government of India's single sign-on platform to access connected online services.",
+    category: "Digital", type: "Government",
+    url: "https://meripehchaan.gov.in/",
+    keywords: "meripehchaan national single sign on login digital identity"
+  },
+
+  // 164
+  {
+    name: "API Setu",
+    description: "Discover government and enterprise APIs for digital integration and development.",
+    category: "Digital", type: "Government",
+    url: "https://apisetu.gov.in/",
+    keywords: "api setu government api digital india developer integration"
+  },
+
+  // ================= AGRICULTURE & ENERGY =================
+
+  // 165
+  {
+    name: "PM-KUSUM",
+    description: "Explore solar energy support and scheme information for farmers.",
+    category: "Agriculture", type: "Government",
+    url: "https://pmkusum.mnre.gov.in/",
+    keywords: "pm kusum solar pump farmer solar energy agriculture"
+  },
+
+  // 166
+  {
+    name: "PM Surya Ghar Muft Bijli Yojana",
+    description: "Apply for rooftop solar scheme services and explore residential solar subsidy information.",
+    category: "Digital", type: "Government",
+    url: "https://pmsuryaghar.gov.in/",
+    keywords: "pm surya ghar rooftop solar electricity subsidy muft bijli solar panel"
+  },
+
+  // =====================================================
+  // 167 TO 180 — 14 NEW SERVICE LISTINGS
+  // =====================================================
+
+  // ================= FOOD SAFETY SERVICES =================
+
+  // 167
+  {
+    name: "FoSCoS - FSSAI",
+    description: "Apply for food business licenses and registrations, renewals and other food safety compliance services.",
+    category: "Government", type: "Government",
+    url: "https://foscos.fssai.gov.in/",
+    keywords: "foscos fssai food license food registration restaurant hotel food business"
+  },
+
+  // 168
+  {
+    name: "Food Import Clearance System",
+    description: "Access online food import clearance, consignment tracking and related services.",
+    category: "Government", type: "Government",
+    url: "https://fics.fssai.gov.in/",
+    keywords: "fics food import clearance importer customs food consignment"
+  },
+
+  // 169
+  {
+    name: "FoSTaC",
+    description: "Explore food safety training and certification programmes for food business operators.",
+    category: "Education", type: "Government",
+    url: "https://fostac.fssai.gov.in/",
+    keywords: "fostac food safety training certification food supervisor fssai"
+  },
+
+  // 170
+  {
+    name: "Indian Food Laboratory Network",
+    description: "Access laboratory registration, food testing network information and laboratory resources.",
+    category: "Healthcare", type: "Government",
+    url: "https://infolnet.fssai.gov.in/",
+    keywords: "infolnet food laboratory testing food sample lab fssai"
+  },
+
+  // 171
+  {
+    name: "Food Safety Mitra",
+    description: "Find food safety support professionals and explore Food Safety Mitra registration services.",
+    category: "Government", type: "Government",
+    url: "https://mitra.fssai.gov.in/",
+    keywords: "food safety mitra fssai food business registration consultant"
+  },
+
+  // 172
+  {
+    name: "Food Fortification Resource Centre",
+    description: "Explore information and resources related to food fortification and nutrition initiatives.",
+    category: "Healthcare", type: "Government",
+    url: "https://ffrc.fssai.gov.in/",
+    keywords: "ffrc food fortification nutrition fortified food fssai"
+  },
+
+  // 173
+  {
+    name: "Jaivik Bharat",
+    description: "Explore India's organic food identity and information about certified organic products.",
+    category: "Agriculture", type: "Government",
+    url: "https://jaivikbharat.fssai.gov.in/",
+    keywords: "jaivik bharat organic food organic certification jaivik organic products"
+  },
+
+  // 174
+  {
+    name: "FSSAI Hygiene Rating",
+    description: "Explore hygiene ratings and food safety information for food service establishments.",
+    category: "Healthcare", type: "Government",
+    url: "https://hygiene.fssai.gov.in/",
+    keywords: "fssai hygiene rating restaurant food safety cleanliness"
+  },
+
+  // ================= MSME & BUSINESS SERVICES =================
+
+  // 175
+  {
+    name: "Udyam Registration",
+    description: "Register eligible micro, small and medium enterprises through the official MSME portal.",
+    category: "Government", type: "Government",
+    url: "https://udyamregistration.gov.in/",
+    keywords: "udyam msme registration small business micro enterprise medium enterprise entrepreneur"
+  },
+
+  // 176
+  {
+    name: "MSME Samadhaan",
+    description: "Register and track delayed payment complaints for eligible micro and small enterprises.",
+    category: "Government", type: "Government",
+    url: "https://samadhaan.msme.gov.in/",
+    keywords: "msme samadhaan delayed payment business complaint small enterprise"
+  },
+
+  // 177
+  {
+    name: "MSME Sambandh",
+    description: "Explore public procurement information and opportunities for micro and small enterprises.",
+    category: "Government", type: "Government",
+    url: "https://sambandh.msme.gov.in/",
+    keywords: "msme sambandh public procurement government purchase small business tender"
+  },
+
+  // 178
+  {
+    name: "PMEGP",
+    description: "Apply for the Prime Minister's Employment Generation Programme for eligible new micro-enterprises.",
+    category: "Government", type: "Government",
+    url: "https://pmegp.msme.gov.in/",
+    keywords: "pmegp employment generation loan subsidy business entrepreneur self employment"
+  },
+
+  // 179
+  {
+    name: "SFURTI",
+    description: "Explore support for traditional industries, artisan clusters and rural enterprise development.",
+    category: "Government", type: "Government",
+    url: "https://sfurti.msme.gov.in/",
+    keywords: "sfurti traditional industry artisan cluster rural industry handicraft"
+  },
+
+  // 180
+  {
+    name: "MSME Incubation Scheme",
+    description: "Explore incubation support for innovative ideas, entrepreneurship and business development.",
+    category: "Jobs", type: "Government",
+    url: "https://my.msme.gov.in/inc/",
+    keywords: "msme incubation innovation startup business idea entrepreneurship"
+  },
+
+
 
 ];
 
@@ -1332,7 +2014,7 @@ function syncFilterControls() {
 function updateFilters() {
 
   activeSearch = elements.directorySearch
-    ? elements.directorySearch.value.trim()
+    ? elements.directorySearch.value
     : "";
 
   activeCategory = elements.categoryFilter
@@ -1592,13 +2274,13 @@ if (elements.activeFilters) {
 
 
       if (filterName === "all") {
-  resetFilters();
-  return;
-}
+        resetFilters();
+        return;
+      }
 
-if (filterName === "search") {
-  activeSearch = "";
-}
+      if (filterName === "search") {
+        activeSearch = "";
+      }
 
       else if (filterName === "category") {
         activeCategory = DEFAULT_CATEGORY;
