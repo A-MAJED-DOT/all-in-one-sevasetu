@@ -184,10 +184,11 @@ const SERVICES = [
   },
   {
     name: "Ayushman Bharat PM-JAY",
-    description: "Information and beneficiary services for eligible health coverage.",
-    category: "Government", type: "Government",
-    url: "https://pmjay.gov.in/",
-    keywords: "ayushman bharat pmjay health card"
+  description: "Official information about Ayushman Bharat PM-JAY, eligibility, health coverage and beneficiary services.",
+  category: "Government",
+  type: "Government",
+  url: "https://pmjay.gov.in/",
+  keywords: "ayushman bharat pmjay health card health insurance eligibility",
   },
   {
     name: "MahaDBT",
