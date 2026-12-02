@@ -12,43 +12,55 @@ A responsive, user-friendly online services directory that helps people across I
 
 ## About the Project
 
-All-in-One SevaSetu is an independent online services directory designed to make it easier for people to discover important digital services across India.
+All-in-One SevaSetu is an independent online services discovery platform designed to make it easier for people across India to find important digital services.
 
-The platform brings together useful service links from different categories and allows users to search, browse, filter and access external provider websites directly.
+The platform brings together **230 service listings** from different categories and allows users to search, browse, filter, sort and access external provider websites directly.
 
 SevaSetu is an information and discovery platform. It does not process applications or provide government services itself.
 
+## Project Objectives
+
+- Bring useful Indian online services together in one directory.
+- Make important digital services easier to discover.
+- Provide a simple and accessible browsing experience.
+- Help users find relevant official and trusted provider websites.
+- Support convenient access across desktop, tablet and mobile devices.
+
 ## Project Highlights
 
-- **180 service listings** across multiple categories.
+- **230 service listings** across seven categories.
 - Responsive desktop, tablet and mobile interface.
-- Fast search and filtering experience.
+- Fast search, filtering and sorting.
+- Government, Public Sector and Private provider filters.
+- State government portal directory.
 - Free static website hosting through GitHub Pages.
 - No database or backend dependency.
-- Optimized PageSpeed scores.
+- SEO-friendly website structure.
+- Optimized PageSpeed scores in the latest recorded test.
 
 ## Features
 
 - Responsive design for desktop, tablet and mobile.
 - Search services by name, description and keywords.
 - English, Hindi and Marathi keyword support.
-- Browse services by category.
+- Browse services through seven categories.
 - Filter providers by Government, Public Sector and Private.
-- Sort services alphabetically (A–Z and Z–A).
+- Sort services using Recommended / Popular, A–Z and Z–A.
 - Load More functionality for service listings.
 - Popular search shortcuts.
-- State government portal directory.
+- State government portal directory with search.
 - Mobile-friendly navigation menu.
 - Active filter indicators and Clear Filters option.
 - Keyboard shortcut (`/`) to focus directory search.
 - Back-to-top button.
-- Secure external links with HTTP/HTTPS validation and `noopener noreferrer`.
+- External link validation for HTTP and HTTPS URLs.
+- Secure external links using `noopener noreferrer`.
 - Locally hosted Lucide icons.
-- SEO-friendly page metadata, sitemap and robots.txt.
+- SEO-friendly metadata, sitemap and robots.txt.
 
-## Categories
+## Service Categories
 
-The directory includes the following categories:
+The directory includes seven categories:
 
 1. Government
 2. Education
@@ -58,32 +70,43 @@ The directory includes the following categories:
 6. Digital
 7. Agriculture
 
+## Provider Types
+
+Services are classified into three provider types:
+
+- **Government:** Services operated by government departments and authorities.
+- **Public Sector:** Services provided by public sector organisations and institutions.
+- **Private:** Services provided by private organisations.
+
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Website structure |
-| CSS3 | Styling and responsive layout |
+| CSS3 | Styling and responsive layouts |
 | Vanilla JavaScript | Search, filtering, sorting and interactions |
 | Lucide Icons | Interface icons |
 | Google Fonts | DM Sans and Manrope typography |
+| Git | Version control |
+| GitHub | Source code hosting |
 | GitHub Pages | Static website hosting |
-| Git & GitHub | Version control and source code hosting |
 
 ## Project Architecture
 
 SevaSetu is built using frontend technologies only.
 
-- No database.
-- No JSON data files.
-- No backend services.
-- No admin panel.
-- No React or Next.js.
-- No separate data-management system.
+The project does not require:
+
+- A database.
+- JSON data files.
+- Backend services.
+- An admin panel.
+- React or Next.js.
+- A separate data-management system.
 
 All service information is maintained directly inside the JavaScript `SERVICES` array in `js/script.js`.
 
-This keeps the project lightweight, simple and easy to maintain.
+This architecture keeps the project lightweight, straightforward and easy to maintain.
 
 ## Project Structure
 
@@ -107,7 +130,7 @@ all-in-one-sevasetu/
     └── images/
 ```
 
-## Run Locally
+## Run the Project Locally
 
 To run SevaSetu on your computer:
 
@@ -119,7 +142,7 @@ To run SevaSetu on your computer:
 
 The website will open in your default browser.
 
-You can also open `index.html` directly in a modern browser.
+You can also open `index.html` directly in a modern web browser.
 
 ## Add or Update Services
 
@@ -163,10 +186,9 @@ Before adding a service:
 - Verify that the website belongs to the correct organisation.
 - Check that the URL works.
 - Ensure the description is accurate.
-- Use relevant search keywords.
+- Add relevant search keywords.
 - Assign the correct category and provider type.
-
-The current directory contains 180 service listings. Any future expansion should maintain the same verification and quality standards.
+- Check for duplicate listings.
 
 ## Publish with GitHub Pages
 
@@ -183,15 +205,22 @@ To publish future changes:
 1. Open the project folder in VS Code.
 2. Make the required changes.
 3. Open the VS Code terminal.
-4. Run the following commands:
+4. Stage the intended website files.
+5. Commit and push the changes.
+
+Example commands:
 
 ```bash
-git add .
+git add index.html README.md robots.txt sitemap.xml favicon.svg css/style.css js/script.js js/lucide.min.js
+
 git commit -m "Update SevaSetu website"
+
 git push origin main
 ```
 
-GitHub Pages automatically publishes the updated website from the configured `main` branch and root directory.
+Add any other intentionally modified website assets to the staging command when needed. Avoid committing downloaded packages, archives or unnecessary files.
+
+GitHub Pages automatically publishes updates from the configured `main` branch and root directory.
 
 ## SEO and Search Engine Setup
 
@@ -203,27 +232,39 @@ The project includes basic search engine optimization:
 - Google Search Console verification.
 - `robots.txt` for crawler instructions.
 - `sitemap.xml` for search engine discovery.
-- Responsive mobile-friendly layout.
+- Responsive, mobile-friendly layout.
 
-Google Search Console:
-
+**Google Search Console:**  
 https://search.google.com/search-console
 
-## Performance and Quality
+## Testing and Quality Assurance
 
-The website has been tested for its main functionality, including:
+The website has successfully passed local functional testing and live deployment verification.
 
-- Search and keyword matching.
-- Category and provider filters.
-- Alphabetical sorting.
-- Load More functionality.
-- Active filter indicators.
-- External service links.
-- Mobile navigation.
-- Responsive layouts.
-- Footer and back-to-top functionality.
+The following areas were tested:
 
-Latest Mobile PageSpeed Insights results:
+1. Homepage design and service directory.
+2. Search functionality.
+3. Seven category filters.
+4. Four provider filter options.
+5. Three sorting options.
+6. Load More functionality.
+7. Active Filter Chips and Clear Filters.
+8. State Portals search and links.
+9. Mobile navigation.
+10. Back-to-top functionality.
+11. External service links.
+12. Mobile responsiveness.
+
+**Additional checks:**
+
+- Browser Console: No errors observed during the final test.
+- Live deployment: Verified successfully.
+- Live service count: 230.
+
+## Performance Results
+
+Latest recorded Mobile PageSpeed Insights results:
 
 | Metric | Score |
 |---|---:|
@@ -232,7 +273,7 @@ Latest Mobile PageSpeed Insights results:
 | Best Practices | 100 |
 | SEO | 100 |
 
-These scores are test results and may vary depending on testing conditions.
+These are recorded test results. Scores may vary depending on testing conditions, network and browser environment.
 
 ## Important Disclaimer
 
@@ -245,6 +286,19 @@ All external websites belong to their respective organisations and providers.
 Users should always verify application procedures, eligibility requirements, fees, deadlines, required documents and other information on the official provider website before taking action.
 
 SevaSetu does not guarantee the availability, accuracy or continued operation of external websites.
+
+## Future Scope
+
+Potential future improvements include:
+
+- Adding more verified and useful services.
+- Improving service descriptions and search keywords.
+- Expanding state-wise portal information.
+- Improving accessibility and user experience.
+- Keeping external service links updated.
+- Adding more helpful guides and informational resources.
+
+These improvements will be considered in future development phases.
 
 ## Project Goal
 
